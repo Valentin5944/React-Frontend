@@ -1,16 +1,16 @@
-export type AuthMode = 'login' | 'register';
+export type AuthMode = "login" | "register";
 
 export interface AuthFormData {
-  email: string;
-  password: string;
+	email: string;
+	password: string;
 }
 
 export interface UserResponse {
-  id: number;
-  email: string;
+	id: number;
+	email: string;
 }
 
 export interface LoginResponse {
-  message: string;
-  user: UserResponse;
+	message: string;
+	user: UserResponse;
 }
